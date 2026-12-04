@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Learn, Study, and Assimilation</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -30,6 +31,31 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      position: relative;
+    }
+
+    /* Top-Left Logo */
+    .top-logo {
+      position: absolute;
+      top: 24px;
+      left: 28px;
+      z-index: 100;
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .top-logo:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+
+    .top-logo img,
+    .top-logo svg {
+      height: 40px;
+      width: auto;
+      display: block;
     }
 
     /* Main Content */
@@ -37,7 +63,7 @@
       max-width: 800px;
       width: 100%;
       margin: 0 auto;
-      padding: 40px 24px;
+      padding: 88px 24px 40px;
     }
 
     /* Cards Grid */
@@ -153,6 +179,11 @@
   </style>
 </head>
 <body>
+
+  <!-- Top-Left SVG Logo -->
+  <a href="index.html" class="top-logo" aria-label="Home">
+    <img src="logo.svg" alt="Website Logo" />
+  </a>
 
   <main>
     <div class="portal-grid">
